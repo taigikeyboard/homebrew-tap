@@ -1,6 +1,6 @@
 cask "taigikeyboard" do
-  version "3.9.0"
-  sha256 "309e6f0d5829318593f773bae570d03c15a9175a70377ec01c6c7da3b020fd96"
+  version "2026.12.0"
+  sha256 "09b462d0abd48a2e5a297724aa30d0e176c64d7ea26c3cbd35508cb16b711ce7"
 
   # Served from the project's Cloudflare R2 mirror (GitHub release assets are
   # slow on some Taiwanese ISPs); the same bytes as the GitHub release asset.
